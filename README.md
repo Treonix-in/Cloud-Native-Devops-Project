@@ -322,4 +322,4 @@ pipeline {
 - Compliance validation
 
 ---
-/2j7GSPs.png)
+
